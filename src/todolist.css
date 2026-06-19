@@ -1,0 +1,83 @@
+#to-do-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    font-family: Arial, sans-serif;
+    margin-top: 50px;
+    border: 2px solid black;
+    width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+
+    
+}
+
+ol {
+    padding: 0;
+    width: 100%;
+    max-width: 400px; 
+}
+
+li {
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 5px;
+    width: 400px; 
+    margin-bottom:15px ;
+    border-radius: 10px;
+}
+
+.task-checkbox {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.task-item .text {
+    flex: 1;
+}
+
+.task-item.completed .text {
+    opacity: 0.4;
+    text-decoration: line-through;
+}
+
+.button-group {
+    display: flex;
+    gap: 5px; 
+    flex-shrink: 0;
+}
+
+.border{
+    border: none;
+}
+
+.add-button{
+    background-color: black;
+    color: white;
+    margin-left: 10px;
+    border-radius: 8px;
+    height: 30px;
+    width:90px;
+
+}
+
+input{
+    width: 300px;
+    border:1px solid black ;
+    border-radius: 5px ;
+    height: 30px;
+    margin-left: 15px;
+
+}
